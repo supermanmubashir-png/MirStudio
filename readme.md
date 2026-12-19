@@ -29,7 +29,7 @@ MirStudio brings your apps, useful tools, favourites, activity and updates toget
 
 ## Explore the ecosystem
 
-MirStudio brings together 23 apps across productivity, learning, utilities, creativity and entertainment. Open Explore to browse the catalogue, search for an app, view its details and visit its official destination.
+MirStudio brings together 24 apps across productivity, learning, utilities, creativity and entertainment. Open Explore to browse the catalogue, search for an app, view its details and visit its official destination.
 
 ## Your Home dashboard
 
