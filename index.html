@@ -278,7 +278,7 @@
     .app-icon .icon-fallback,.detail-app-icon .icon-fallback{position:absolute;inset:0;display:grid;place-items:center;font-size:17px;font-weight:900;letter-spacing:-.5px;color:var(--accent);opacity:0;pointer-events:none}
     .app-icon.missing-icon .icon-fallback,.detail-app-icon.missing-icon .icon-fallback{opacity:1}
     .app-icon{background:var(--panel-strong)}
-    .app-open-button{border:1px solid var(--line);background:transparent;color:var(--accent);padding:5px 8px;border-radius:10px;font-size:9px;font-weight:850;cursor:pointer;white-space:nowrap}
+    .app-open-button{border:1px solid var(--line);background:var(--accent-soft);color:var(--accent);padding:8px 14px;min-height:36px;border-radius:12px;font-size:12px;font-weight:900;cursor:pointer;white-space:nowrap}.app-open-button:disabled{opacity:.72;cursor:not-allowed}
     .app-install-button{flex:1;min-width:92px;border:0;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;padding:11px 16px;border-radius:13px;font-size:12px;font-weight:950;cursor:pointer;white-space:nowrap;box-shadow:0 8px 20px color-mix(in srgb,var(--accent) 24%,transparent)}
     .app-card-actions{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
     .app-web-icon{width:25px;height:25px;display:inline-grid;place-items:center;flex:0 0 25px;border:1px solid var(--line);border-radius:50%;color:var(--muted);background:var(--panel-soft)}
@@ -690,6 +690,19 @@
       "desktop interface"
     ],
     "purpose": "Best suited to an immersive desktop-style web operating-system experience."
+  },
+  {
+    "id": "miros-mobile",
+    "name": "MirOS -Mobile",
+    "url": "",
+    "icon": "📱",
+    "description": "The mobile edition of MirOS is in development and will launch soon.",
+    "category": "os",
+    "categories": ["os"],
+    "tags": ["coming soon", "mobile operating system", "mobile interface", "MirOS mobile"],
+    "keywords": ["miros mobile", "miros-mobile", "miros -mobile", "mobile os", "mobile operating system", "coming soon"],
+    "purpose": "A mobile-focused MirOS experience. Launching soon.",
+    "comingSoon": true
   },
   {
     "id": "syncbee",
@@ -1441,6 +1454,28 @@
     }
     const NEWS = [
   {
+    "date": "22-12-2026 • MirOS update",
+    "title": "🖥️ MirOS has received a new update",
+    "body": "MirOS has been updated. Open MirOS from the Apps catalogue to explore the latest available version.",
+    "subhead": "Update availability",
+    "points": [
+      "The latest MirOS update is available now.",
+      "Open the MirOS app page in MirStudio to visit the live experience."
+    ],
+    "link": {"label": "Open MirOS", "url": "https://supermanmubashir-png.github.io/MirOS/"}
+  },
+  {
+    "date": "22-12-2026 • Launch announcement",
+    "title": "📱 MirOS -Mobile is launching soon",
+    "body": "A mobile edition of MirOS is on the way. MirOS -Mobile has been added to the MirStudio catalogue so you can find it ahead of launch.",
+    "subhead": "Coming soon",
+    "points": [
+      "The mobile edition is not available to open yet.",
+      "Its MirStudio app listing will show Coming soon until launch."
+    ],
+    "link": {"label": "View MirOS -Mobile in MirStudio", "url": "https://supermanmubashir-png.github.io/MirStudio/?MirOS-Mobile"}
+  },
+  {
     "date": "16-12-2026 • New game · App 24",
     "title": "🥊 Stomach Fight joins MirStudio Games",
     "body": "Stomach Fight has joined the MirStudio Games collection as app number 24. Explore its story-driven progression, take on major boss events, unlock costumes and discover its extra game features. View Stomach Fight in MirStudio to open its app profile and find the game and repository links.",
@@ -1920,7 +1955,7 @@
     let favorites=safeParse(FAV,[]);if(!Array.isArray(favorites))favorites=[];
     let recent=safeParse(RECENT,[]);if(!Array.isArray(recent))recent=[];
     let activeFilter='all';let favOnly=false;let sortMode='created-newest';let toastTimer;
-    const CREATED_ORDER=['minecraft-website','quran-reader-plus','smart-notes','windows-12','speedometer','ayah-ai','speedometer-plus','utilix','syncbee','noor-al-quran','quran-hub','miros','filics','camera','compass','clock','flashlight','calculator','troll-devil','real-life-simulator','67','dochub','numberlab','stomach-fight'];
+    const CREATED_ORDER=['minecraft-website','quran-reader-plus','smart-notes','windows-12','speedometer','ayah-ai','speedometer-plus','utilix','syncbee','noor-al-quran','quran-hub','miros-mobile','miros','filics','camera','compass','clock','flashlight','calculator','troll-devil','real-life-simulator','67','dochub','numberlab','stomach-fight'];
     const OPEN_STATS_KEY='mirone.openStats.v1';let openStats=safeParse(OPEN_STATS_KEY,{});if(!openStats||typeof openStats!=='object'||Array.isArray(openStats))openStats={};
     const $=id=>document.getElementById(id);
     const esc=value=>String(value).replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
@@ -1944,7 +1979,7 @@
     $('headerSearch').addEventListener('click',()=>{setPage('explore');setExploreTab('apps',true)});
 
     const CATEGORY_LABELS={ai:'AI',quranic:'Quranic','quran-reader':'Quran Reader',social:'Social',productivity:'Productivity',speedometer:'Speedometer',os:'OS',utility:'Utilities',games:'Games'};
-    function appCard(app){const fav=favorites.includes(app.id);const tags=(app.categories||[app.category]).slice(0,3).map(cat=>`<span class="category-tag">${esc(CATEGORY_LABELS[cat]||cat)}</span>`).join('');return `<article class="glass-card app-card" data-app-card="${app.id}" data-details="${app.id}" role="button" tabindex="0" aria-label="View details for ${esc(app.name)}"><div class="app-card-main">${appIconMarkup(app)}<div class="app-card-copy"><h3>${esc(app.name)}</h3><p>${esc(app.description)}</p><div class="category-tags">${tags}</div></div></div><div class="app-card-actions"><button type="button" class="favorite-button ${fav?'active':''}" data-favorite="${app.id}" aria-label="${fav?'Remove':'Add'} ${esc(app.name)} ${fav?'from':'to'} favourites">${fav?'★':'☆'}</button><button type="button" class="app-open-button" data-open-app="${app.id}">Open</button><span class="app-web-icon" title="App website" aria-label="App website"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"></path></svg></span></div></article>`}
+    function appCard(app){const fav=favorites.includes(app.id);const tags=(app.categories||[app.category]).slice(0,3).map(cat=>`<span class="category-tag">${esc(CATEGORY_LABELS[cat]||cat)}</span>`).join('');return `<article class="glass-card app-card" data-app-card="${app.id}" data-details="${app.id}" role="button" tabindex="0" aria-label="View details for ${esc(app.name)}"><div class="app-card-main">${appIconMarkup(app)}<div class="app-card-copy"><h3>${esc(app.name)}</h3><p>${esc(app.description)}</p><div class="category-tags">${tags}</div></div></div><div class="app-card-actions"><button type="button" class="favorite-button ${fav?'active':''}" data-favorite="${app.id}" aria-label="${fav?'Remove':'Add'} ${esc(app.name)} ${fav?'from':'to'} favourites">${fav?'★':'☆'}</button><button type="button" class="app-open-button" data-open-app="${app.id}" ${app.comingSoon?'disabled aria-label="MirOS -Mobile coming soon"':''}>${app.comingSoon?'Coming soon':'Open app'}</button><span class="app-web-icon" title="App website" aria-label="App website"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"></path></svg></span></div></article>`}
     function newsCard(news){let body=esc(news.body);if(news.link)body=body.replace(esc(news.link.label),`<a href="${esc(news.link.url)}" target="_blank" rel="noopener noreferrer">${esc(news.link.label)}</a>`);return `<article class="glass-card news-card"><span class="news-date">${esc(news.date)} · Archive</span><h3>${esc(news.title)}</h3><p>${body}</p>${news.subhead?`<p class="news-subhead">${esc(news.subhead)}</p>`:''}<ul class="news-points">${news.points.map(point=>`<li>${esc(point)}</li>`).join('')}</ul>${news.link?`<a class="news-link" href="${esc(news.link.url)}" target="_blank" rel="noopener noreferrer">Visit ${esc(news.link.label)} ↗</a>`:''}</article>`}
     function sortedApps(list){const copy=[...list],rank=id=>CREATED_ORDER.indexOf(id);if(sortMode==='created-oldest')return copy.sort((a,b)=>rank(a.id)-rank(b.id));if(sortMode==='created-newest')return copy.sort((a,b)=>rank(b.id)-rank(a.id));if(sortMode==='name-az')return copy.sort((a,b)=>a.name.localeCompare(b.name));if(sortMode==='name-za')return copy.sort((a,b)=>b.name.localeCompare(a.name));if(sortMode==='recent')return copy.sort((a,b)=>(recent.indexOf(a.id)<0?999:recent.indexOf(a.id))-(recent.indexOf(b.id)<0?999:recent.indexOf(b.id)));if(sortMode==='most-opened')return copy.sort((a,b)=>(openStats[b.id]?.count||0)-(openStats[a.id]?.count||0));return copy}
     function renderExploreCatalogue(filtered){const host=$('exploreApps');const empty='<div class="glass-card empty-state no-results"><strong>No apps found</strong>Try another search or choose a different category.</div>';const layout=prefs.exploreLayout||'sections';host.className='explore-catalogue explore-layout-'+layout;if(!filtered.length){host.innerHTML=empty;return}if(layout==='continuous'){host.innerHTML='<div class="app-grid">'+filtered.map(appCard).join('')+'</div>';return}if(layout==='playstore'){host.innerHTML='<div class="app-grid explore-store-grid">'+filtered.map(appCard).join('')+'</div>';return}if(layout==='categories'){const cats=[...new Set(APPS.flatMap(a=>a.categories||[a.category]))];host.innerHTML='<div class="explore-category-tiles">'+cats.map(c=>'<button class="explore-category-tile '+(activeFilter===c?'active':'')+'" type="button" data-category-view="'+esc(c)+'"><strong>'+esc(CATEGORY_LABELS[c]||c)+'</strong><span>'+APPS.filter(a=>(a.categories||[a.category]).includes(c)).length+' apps</span></button>').join('')+'</div><div class="app-grid">'+filtered.map(appCard).join('')+'</div>';return}const groups=[...new Set(filtered.map(a=>(a.categories||[a.category])[0]))];host.innerHTML=groups.map(c=>'<section class="explore-app-section"><div class="section-head"><div><h3>'+esc(CATEGORY_LABELS[c]||c)+'</h3><p>'+filtered.filter(a=>(a.categories||[a.category])[0]===c).length+' apps</p></div></div><div class="app-grid">'+filtered.filter(a=>(a.categories||[a.category])[0]===c).map(appCard).join('')+'</div></section>').join('')}
@@ -1971,13 +2006,13 @@
       const permissionNote=(id==='speedometer'||id==='speedometer-plus'||id==='compass')
         ? 'Speed measurement may request device location permission. You control that permission through your browser or device settings.'
         : 'MirStudio opens this experience but does not manage its accounts or the information you choose to enter there. Check the app itself for its own privacy and data controls.';
-      const appHost=new URL(app.url).hostname;
+      const appHost=app.comingSoon?'Not launched yet':new URL(app.url).hostname;
       const repositoryMarkup=app.repo?`<div class="detail-info-item"><span>Source repository</span><strong><a href="${esc(app.repo)}" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a></strong></div>`:'';
       $('appDetailContent').innerHTML=`
         <section class="glass-card detail-hero">${appIconMarkup(app,'detail-app-icon')}<div><p class="eyebrow">MirStudio ecosystem app</p><h1 class="detail-app-name">${esc(app.name)}</h1><p class="detail-app-purpose">${esc(app.purpose)}</p><div class="detail-categories">${categories.map(cat=>`<span class="category-tag">${esc(cat)}</span>`).join('')}</div></div></section>
         <section class="glass-card detail-section"><h3>About ${esc(app.name)}</h3><p>${esc(about)}</p></section>
         <section class="glass-card detail-section"><h3>What it is useful for</h3><p>${esc(app.purpose)}</p><div class="detail-categories">${bestFor.map(tag=>`<span class="category-tag">${esc(tag)}</span>`).join('')}</div></section>
-        <section class="glass-card detail-section"><h3>App links</h3><div class="detail-info-grid"><div class="detail-info-item"><span>Official website</span><strong><a href="${esc(app.url)}" target="_blank" rel="noopener noreferrer">Open website ↗</a></strong></div>${repositoryMarkup}</div></section>
+        <section class="glass-card detail-section"><h3>App links</h3><div class="detail-info-grid">${app.comingSoon?'<div class="detail-info-item"><span>Launch status</span><strong>Coming soon</strong></div>':<div class="detail-info-item"><span>Official website</span><strong><a href="${esc(app.url)}" target="_blank" rel="noopener noreferrer">Open website ↗</a></strong></div>}${repositoryMarkup}</div></section>
         <section class="glass-card detail-section"><h3>Key features</h3><ul class="detail-feature-list">${features.map(feature=>`<li>${esc(feature)}</li>`).join('')}</ul></section>
         <section class="glass-card detail-section"><h3>App information</h3><div class="detail-info-grid"><div class="detail-info-item"><span>Category</span><strong>${esc(categories.join(' · '))}</strong></div><div class="detail-info-item"><span>Experience type</span><strong>App</strong></div><div class="detail-info-item"><span>Part of</span><strong>MirStudio ecosystem</strong></div><div class="detail-info-item"><span>Website host</span><strong>${esc(appHost)}</strong></div><div class="detail-info-item"><span>Launch preference</span><strong>${prefs.launchMode==='tab'?'New browser tab':'Inside MirStudio where supported'}</strong></div>${repositoryMarkup}</div></section>
         <section class="glass-card detail-section"><h3>Access and privacy</h3><p>${esc(permissionNote)} The destination website may require an internet connection and follows its own privacy practices.</p></section>
@@ -2000,13 +2035,15 @@
       const hint=$('detailOpenHint');
       if(!button||!hint)return;
       const inTab=prefs.launchMode==='tab';
+      if(activeDetailId&&APPS.find(a=>a.id===activeDetailId)?.comingSoon){button.textContent='Coming soon';button.disabled=true;hint.textContent='MirOS -Mobile has not launched yet.';return}
+      button.disabled=false;
       button.textContent='Open app';
       hint.textContent=inTab?'Opens the app website':'Opens inside MirStudio where supported; use the external fallback if blocked';
     }
     function closeAppDetails(){if(!$('appDetailScreen').classList.contains('open'))return;$('appDetailScreen').classList.remove('open');$('appDetailScreen').setAttribute('aria-hidden','true');document.body.classList.remove('detail-open');document.body.style.overflow='';document.title='MirStudio 4.3.0 — One Connected Ecosystem';activeDetailId=null;if(location.search)history.replaceState(history.state||{},'',location.pathname+location.hash);window.scrollTo({top:detailReturnScroll,behavior:prefs.motionEnabled?'smooth':'auto'})}
     function recordOpen(id){if(prefs.keepAppHistory!==false&&prefs.m423Settings?.keepAppHistory!==false&&prefs.m423Settings?.m423KeepRecent!==false)recent=[id,...recent.filter(x=>x!==id)].slice(0,20);const previous=openStats[id]||{count:0};openStats[id]={count:(previous.count||0)+1,lastOpened:new Date().toISOString()};persist();renderApps();vibrate()}
-    function openAppExternal(id){const app=APPS.find(a=>a.id===id);if(!app)return;const opened=window.open(app.url,'_blank');if(!opened){showToast('Your browser blocked the app. Use the external link in the app workspace.');return}opened.opener=null;recordOpen(id);closeAppDetails();showToast('Opening '+app.name)}
-    function openApp(id,mode=prefs.launchMode){const app=APPS.find(a=>a.id===id);if(!app)return;if(mode==='tab'){openAppExternal(id);return}recordOpen(id);closeAppDetails();$('workspaceTitle').textContent=app.name;$('workspaceExternal').href=app.url;$('appFrame').src=app.url;$('workspace').classList.add('open');document.body.style.overflow='hidden'}
+    function openAppExternal(id){const app=APPS.find(a=>a.id===id);if(!app)return;if(app.comingSoon){showToast('MirOS -Mobile is coming soon');return}const opened=window.open(app.url,'_blank');if(!opened){showToast('Your browser blocked the app. Use the external link in the app workspace.');return}opened.opener=null;recordOpen(id);closeAppDetails();showToast('Opening '+app.name)}
+    function openApp(id,mode=prefs.launchMode){const app=APPS.find(a=>a.id===id);if(!app)return;if(app.comingSoon){showToast('MirOS -Mobile is coming soon');return}if(mode==='tab'){openAppExternal(id);return}recordOpen(id);closeAppDetails();$('workspaceTitle').textContent=app.name;$('workspaceExternal').href=app.url;$('appFrame').src=app.url;$('workspace').classList.add('open');document.body.style.overflow='hidden'}
     function closeWorkspace(){$('workspace').classList.remove('open');$('appFrame').src='about:blank';document.body.style.overflow=''}
     $('closeWorkspace').addEventListener('click',closeWorkspace);$('workspace').addEventListener('click',e=>{if(e.target===$('workspace'))closeWorkspace()});$('detailBack').addEventListener('click',closeAppDetails);$('detailOpen').addEventListener('click',()=>{if(activeDetailId)openApp(activeDetailId)});$('detailFavorite').addEventListener('click',()=>{if(!activeDetailId)return;const id=activeDetailId;toggleFavorite(id);$('detailFavorite').textContent=favorites.includes(id)?'★':'☆';$('detailFavorite').setAttribute('aria-label',favorites.includes(id)?'Remove from favourites':'Add to favourites')});$('detailShare').addEventListener('click',async()=>{const app=APPS.find(item=>item.id===activeDetailId);if(!app)return;try{if(navigator.share)await navigator.share({title:app.name,url:app.url});else if(navigator.clipboard?.writeText){await navigator.clipboard.writeText(app.url);showToast('App link copied')}else showToast('Sharing is not available in this browser')}catch(error){if(error.name!=='AbortError')showToast('Could not share this app')}});document.addEventListener('keydown',e=>{if(e.key==='Escape'){if($('workspace').classList.contains('open'))closeWorkspace();else closeAppDetails()}});
 
