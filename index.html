@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#f4f7fb">
-  <meta name="description" content="MirStudio 4.3.0 — a 24-app ecosystem with a removable Home dashboard and a redesigned hero panel.">
+  <meta name="description" content="MirStudio 4.3.0 — a 25-app ecosystem with a removable Home dashboard and a redesigned hero panel.">
   <title>MirStudio 4.3.0 — One Connected Ecosystem</title>
   <link rel="icon" type="image/png" href="icon.png">
   <link rel="apple-touch-icon" href="icon.png">
@@ -244,9 +244,9 @@
     .detail-info-item strong{font-size:12px}
     .detail-bottom-bar{position:fixed;left:0;right:0;bottom:0;z-index:5;padding:12px max(16px,calc((100vw - 1000px)/2)) calc(12px + env(safe-area-inset-bottom));display:flex;align-items:center;gap:12px;background:var(--dock-bg);border-top:1px solid var(--line);backdrop-filter:blur(28px);-webkit-backdrop-filter:blur(28px)}
     .detail-bottom-label{flex:1;min-width:0}.detail-bottom-label strong{display:block;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.detail-bottom-label span{display:block;color:var(--muted);font-size:10px;margin-top:3px}
-    .detail-open-button{min-width:170px;min-height:48px;border:0;border-radius:15px;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;font-size:13px;font-weight:900;cursor:pointer;box-shadow:0 9px 22px color-mix(in srgb,var(--accent) 24%,transparent)}
+    .detail-open-button{flex:1;width:100%;min-width:220px;min-height:48px;border:0;border-radius:15px;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;font-size:13px;font-weight:900;cursor:pointer;box-shadow:0 9px 22px color-mix(in srgb,var(--accent) 24%,transparent)}
     body.detail-open .bottom-dock-wrap{display:none}
-    @media(max-width:650px){.detail-hero{grid-template-columns:76px minmax(0,1fr);gap:15px;padding:18px}.detail-app-icon{height:76px;width:76px;border-radius:22px;font-size:38px}.detail-app-name{font-size:24px}.detail-app-purpose{font-size:11px}.detail-section{padding:17px}.detail-feature-list{grid-template-columns:1fr}.detail-info-grid{grid-template-columns:1fr 1fr}.detail-bottom-bar{padding-left:12px;padding-right:12px;gap:8px}.detail-bottom-label{display:none}.detail-open-compact{min-width:76px}.detail-install-button{min-width:0}}
+    @media(max-width:650px){.detail-hero{grid-template-columns:76px minmax(0,1fr);gap:15px;padding:18px}.detail-app-icon{height:76px;width:76px;border-radius:22px;font-size:38px}.detail-app-name{font-size:24px}.detail-app-purpose{font-size:11px}.detail-section{padding:17px}.detail-feature-list{grid-template-columns:1fr}.detail-info-grid{grid-template-columns:1fr 1fr}.detail-bottom-bar{padding-left:12px;padding-right:12px;gap:8px}.detail-bottom-label{display:none}.detail-open-compact{flex:1;width:100%;min-width:0}.detail-install-button{min-width:0}}
     /* MirStudio's balanced glass identity is the fixed base; colour themes remain fully selectable. */
     body[data-style="signature"]{--radius:27px;--blur:24px}
     body[data-theme="emerald"]{--reference-cyan:rgba(16,185,129,.19);--reference-purple:rgba(5,150,105,.14);--reference-pink:rgba(52,211,153,.12)}
@@ -661,769 +661,888 @@
   (() => {
     'use strict';
     const APPS = [
-  {
-    "id": "miros",
-    "name": "MirOS",
-    "url": "https://supermanmubashir-png.github.io/MirOS/",
-    "icon": "🖥️",
-    "description": "An immersive desktop web operating-system interface with window management, themes and modular app shortcuts.",
-    "category": "os",
-    "categories": [
-      "os"
-    ],
-    "tags": [
-      "desktop experience",
-      "desktop operating system",
-      "web os",
-      "browser desktop",
-      "window management",
-      "desktop interface"
-    ],
-    "keywords": [
-      "miros",
-      "web os",
-      "web operating system",
-      "desktop web os",
-      "browser operating system",
-      "desktop environment",
-      "virtual desktop",
-      "desktop interface"
-    ],
-    "purpose": "Best suited to an immersive desktop-style web operating-system experience."
-  },
-  {
-    "id": "miros-mobile",
-    "name": "MirOS -Mobile",
-    "url": "",
-    "icon": "📱",
-    "description": "The mobile edition of MirOS is in development and will launch soon.",
-    "category": "os",
-    "categories": ["os"],
-    "tags": ["coming soon", "mobile operating system", "mobile interface", "MirOS mobile"],
-    "keywords": ["miros mobile", "miros-mobile", "miros -mobile", "mobile os", "mobile operating system", "coming soon"],
-    "purpose": "A mobile-focused MirOS experience. Launching soon.",
-    "comingSoon": true
-  },
-  {
-    "id": "syncbee",
-    "name": "SyncBee",
-    "url": "https://supermanmubashir-png.github.io/SyncBee",
-    "icon": "💬",
-    "description": "A chatting and file-sending application with UtiliX-powered message assistance and file sharing.",
-    "category": "social",
-    "categories": [
-      "social",
-      "ai"
-    ],
-    "tags": [
-      "chatting",
-      "messaging",
-      "send files",
-      "file sharing",
-      "peer messaging",
-      "real-time chat",
-      "share documents"
-    ],
-    "keywords": [
-      "syncbee",
-      "chat app",
-      "chatting",
-      "chat with friends",
-      "send files",
-      "send file",
-      "share files",
-      "file transfer",
-      "transfer files",
-      "messaging",
-      "message people",
-      "file sharing",
-      "real time chat",
-      "peer chat"
-    ],
-    "purpose": "Best suited to chatting with others and sending or sharing files."
-  },
-  {
-    "id": "utilix",
-    "name": "UtiliX",
-    "url": "https://supermanmubashir-png.github.io/UtiliX",
-    "icon": "⚡",
-    "description": "A general-purpose AI assistant for everyday questions, learning, writing, coding guidance and step-by-step problem solving.",
-    "category": "ai",
-    "categories": [
-      "ai"
-    ],
-    "tags": [
-      "AI assistant",
-      "everyday questions",
-      "study help",
-      "writing assistance",
-      "coding guidance",
-      "explanations",
-      "problem solving",
-      "daily tasks"
-    ],
-    "keywords": [
-      "utilix",
-      "general ai",
-      "everyday ai",
-      "assistant",
-      "ask questions",
-      "daily tasks",
-      "general questions",
-      "help me",
-      "problem solving",
-      "study assistant",
-      "ai chatbot",
-      "explain something",
-      "help with homework",
-      "learn a topic",
-      "write something",
-      "improve writing",
-      "coding help",
-      "debug code",
-      "brainstorm ideas",
-      "summarise",
-      "summarize",
-      "step by step help"
-    ],
-    "purpose": "Best suited to everyday AI help, study support, writing, explanations and practical problem solving."
-  },
-  {
-    "id": "ayah-ai",
-    "name": "AyahAI",
-    "url": "https://supermanmubashir-png.github.io/AyahAI/",
-    "icon": "🤖",
-    "description": "A conversational AI experience focused on Islamic topics, Quran and Hadith exploration, and broader knowledge.",
-    "category": "ai",
-    "categories": [
-      "ai",
-      "quranic"
-    ],
-    "tags": [
-      "islamic topics",
-      "quran questions",
-      "islamic learning",
-      "religious knowledge",
-      "ayah explanation",
-      "hadith questions"
-    ],
-    "keywords": [
-      "ayahai",
-      "islamic",
-      "islam",
-      "quran question",
-      "quranic",
-      "explain ayah",
-      "tafsir",
-      "hadith question",
-      "islamic knowledge",
-      "religious",
-      "islamic scholarship",
-      "islamic ai"
-    ],
-    "purpose": "Best suited to exploring Islamic topics and asking Quran- or Hadith-related questions."
-  },
-  {
-    "id": "quran-reader-plus",
-    "name": "Quran Reader+",
-    "url": "https://supermanmubashir-png.github.io/Quraan-Pro",
-    "icon": "📖",
-    "description": "A digital Quran reading experience with audio, recitation and AyahAI contextual insights.",
-    "category": "quran-reader",
-    "categories": [
-      "quran-reader",
-      "quranic",
-      "ai"
-    ],
-    "tags": [
-      "quran reader",
-      "read quran",
-      "recitation",
-      "tilawat",
-      "quran audio",
-      "translation",
-      "mushaf"
-    ],
-    "keywords": [
-      "quran reader plus",
-      "quran reader+",
-      "quraan pro",
-      "quran pro",
-      "read quran",
-      "read the quran",
-      "reading quran",
-      "recite quran",
-      "quran recitation",
-      "quran translation",
-      "tilawat",
-      "listen quran",
-      "mushaf",
-      "quran audio"
-    ],
-    "purpose": "Best suited to reading the Quran and listening to recitation."
-  },
-  {
-    "id": "quran-hub",
-    "name": "Quran Hub",
-    "url": "https://supermanmubashir-png.github.io/QuraanHub",
-    "icon": "🕋",
-    "description": "A unified Quran reader hub bringing seven different Quran reader experiences into one app.",
-    "category": "quran-reader",
-    "categories": [
-      "quran-reader",
-      "quranic"
-    ],
-    "tags": [
-      "multiple quran readers",
-      "seven quran readers",
-      "quran reader collection",
-      "reader hub",
-      "compare quran readers"
-    ],
-    "keywords": [
-      "quran hub",
-      "quranhub",
-      "multiple quran readers",
-      "seven quran readers",
-      "7 quran readers",
-      "different quran readers",
-      "quran reader apps",
-      "switch quran readers",
-      "quran app collection"
-    ],
-    "purpose": "Best suited to exploring and switching between multiple Quran reader experiences."
-  },
-  {
-    "id": "noor-al-quran",
-    "name": "Noor Al Quran",
-    "url": "https://supermanmubashir-png.github.io/NoorAlQuraan/",
-    "icon": "🌙",
-    "description": "An advanced Quran reader featuring detailed typography, search and reciter features, with AyahAI integration.",
-    "category": "quran-reader",
-    "categories": [
-      "quran-reader",
-      "quranic",
-      "ai"
-    ],
-    "tags": [
-      "advanced quran reader",
-      "quran search",
-      "reciters",
-      "quran typography",
-      "ayahai integration"
-    ],
-    "keywords": [
-      "noor al quran",
-      "noor quran",
-      "advanced quran reader",
-      "deep quran search",
-      "search quran",
-      "quran reciter",
-      "quran reading tools",
-      "quran typography"
-    ],
-    "purpose": "Best suited to an advanced Quran reading experience with search and reciter features."
-  },
-  {
-    "id": "smart-notes",
-    "name": "Smart Notes",
-    "url": "https://supermanmubashir-png.github.io/SmartNotes",
-    "icon": "📝",
-    "description": "A quick, organised note-taking tool with UtiliX-powered summarisation and automatic categorisation.",
-    "category": "productivity",
-    "categories": [
-      "productivity",
-      "ai"
-    ],
-    "tags": [
-      "notes",
-      "note taking",
-      "writing",
-      "organise notes",
-      "personal notes",
-      "summarise notes",
-      "categorise notes"
-    ],
-    "keywords": [
-      "smart notes",
-      "write notes",
-      "take notes",
-      "organize notes",
-      "organise notes",
-      "notebook",
-      "jot down",
-      "save notes",
-      "text notes",
-      "summarize notes",
-      "summarise notes",
-      "organize my notes"
-    ],
-    "purpose": "Best suited to writing, organising and summarising notes."
-  },
-  {
-    "id": "windows-12",
-    "name": "Windows 12",
-    "url": "https://supermanmubashir-png.github.io/Windows12/",
-    "icon": "💻",
-    "description": "A futuristic desktop-style operating-system web interface with fluid layouts and settings.",
-    "category": "os",
-    "categories": [
-      "os"
-    ],
-    "tags": [
-      "desktop interface",
-      "desktop os",
-      "operating system",
-      "pc experience",
-      "windows style",
-      "web desktop"
-    ],
-    "keywords": [
-      "windows12",
-      "windows 12",
-      "desktop",
-      "operating system",
-      "os interface",
-      "pc desktop",
-      "computer desktop",
-      "desktop environment",
-      "windows-like desktop",
-      "windows interface"
-    ],
-    "purpose": "Best suited to exploring a futuristic Windows-style desktop web interface."
-  },
-  {
-    "id": "speedometer",
-    "name": "Speedometer",
-    "url": "https://supermanmubashir-png.github.io/Speedometer/",
-    "icon": "🏎️",
-    "description": "A real-time GPS speed and travel-metrics tracker for supported devices.",
-    "category": "speedometer",
-    "categories": [
-      "speedometer"
-    ],
-    "tags": [
-      "speed tracking",
-      "travel speed",
-      "speedometer",
-      "vehicle speed",
-      "gps speed"
-    ],
-    "keywords": [
-      "speedometer",
-      "speed",
-      "track speed",
-      "track my speed",
-      "speed while travelling",
-      "speed while traveling",
-      "vehicle speed",
-      "travel speed",
-      "how fast",
-      "speed tracking",
-      "gps speed"
-    ],
-    "purpose": "Best suited to straightforward real-time speed tracking while travelling."
-  },
-  {
-    "id": "speedometer-plus",
-    "name": "Speedometer+",
-    "url": "https://supermanmubashir-png.github.io/SpeedometerPlus/",
-    "icon": "🚀",
-    "description": "Advanced speed and travel telemetry with trip history, HUD modes and export capabilities.",
-    "category": "speedometer",
-    "categories": [
-      "speedometer"
-    ],
-    "tags": [
-      "advanced speed tracking",
-      "travel tracking",
-      "speedometer plus",
-      "trip history",
-      "telemetry",
-      "hud modes"
-    ],
-    "keywords": [
-      "speedometer plus",
-      "speedometer+",
-      "advanced speed",
-      "advanced tracking",
-      "trip tracking",
-      "travel tracking",
-      "more speed data",
-      "trip history",
-      "speed telemetry",
-      "hud speedometer",
-      "export speed data"
-    ],
-    "purpose": "Best suited when you want advanced speed telemetry, trip history and extra tracking tools."
-  },
-  {
-    "id": "filics",
-    "name": "Filics",
-    "url": "https://supermanmubashir-png.github.io/Filics/",
-    "repo": "https://github.com/supermanmubashir-png/Filics",
-    "icon": "📁",
-    "description": "A combined file explorer and gallery for browsing folders, organising files and viewing photos.",
-    "category": "productivity",
-    "categories": [
-      "productivity"
-    ],
-    "tags": [
-      "file manager",
-      "file explorer",
-      "gallery",
-      "photos",
-      "images",
-      "folders",
-      "albums",
-      "organise files",
-      "browse files"
-    ],
-    "keywords": [
-      "filics",
-      "file manager",
-      "file explorer",
-      "browse files",
-      "manage files",
-      "open folders",
-      "folder browser",
-      "photo gallery",
-      "view photos",
-      "view images",
-      "albums",
-      "organize files",
-      "organise files"
-    ],
-    "purpose": "Best suited to browsing files and folders while keeping photo viewing and gallery tools together."
-  },
-  {
-    "id": "camera",
-    "name": "Camera",
-    "url": "https://supermanmubashir-png.github.io/Camera/",
-    "repo": "https://github.com/supermanmubashir-png/Camera",
-    "icon": "📷",
-    "description": "A mobile-first camera experience with photography, video and creative capture modes.",
-    "category": "utility",
-    "categories": [
-      "utility"
-    ],
-    "tags": [
-      "camera",
-      "photography",
-      "photo capture",
-      "video recording",
-      "camera modes",
-      "mobile camera"
-    ],
-    "keywords": [
-      "camera",
-      "take a photo",
-      "take photos",
-      "photography",
-      "record video",
-      "video camera",
-      "capture image",
-      "camera app",
-      "portrait photo",
-      "night photography",
-      "panorama"
-    ],
-    "purpose": "Best suited to capturing photos and videos with a dedicated mobile camera interface."
-  },
-  {
-    "id": "compass",
-    "name": "Compass",
-    "url": "https://supermanmubashir-png.github.io/Compass/",
-    "repo": "https://github.com/supermanmubashir-png/Compass",
-    "icon": "🧭",
-    "description": "A compass utility with a dedicated Qibla direction experience.",
-    "category": "utility",
-    "categories": [
-      "utility"
-    ],
-    "tags": [
-      "compass",
-      "qibla",
-      "qibla direction",
-      "direction finder",
-      "navigation",
-      "heading"
-    ],
-    "keywords": [
-      "compass",
-      "find direction",
-      "direction finder",
-      "which direction",
-      "qibla",
-      "qibla direction",
-      "qibla finder",
-      "kaaba direction",
-      "heading",
-      "navigation direction"
-    ],
-    "purpose": "Best suited to checking direction and finding the Qibla direction."
-  },
-  {
-    "id": "flashlight",
-    "name": "Flashlight",
-    "url": "https://supermanmubashir-png.github.io/Flashlight/",
-    "repo": "https://github.com/supermanmubashir-png/Flashlight",
-    "icon": "🔦",
-    "description": "A versatile flashlight utility with torch and screen-light modes and customisation options.",
-    "category": "utility",
-    "categories": [
-      "utility"
-    ],
-    "tags": [
-      "flashlight",
-      "torch",
-      "screen light",
-      "SOS light",
-      "colour screen",
-      "light patterns"
-    ],
-    "keywords": [
-      "flashlight",
-      "torch",
-      "turn on light",
-      "phone torch",
-      "screen light",
-      "SOS light",
-      "light patterns",
-      "flash patterns",
-      "bright screen",
-      "flashlight timer"
-    ],
-    "purpose": "Best suited to using the phone's torch or screen as a customisable light."
-  },
-  {
-    "id": "clock",
-    "name": "Clock",
-    "url": "https://supermanmubashir-png.github.io/Clock/",
-    "repo": "https://github.com/supermanmubashir-png/Clock",
-    "icon": "🕒",
-    "description": "A clock utility bringing together alarms, timers, stopwatch and world-time tools.",
-    "category": "utility",
-    "categories": [
-      "utility"
-    ],
-    "tags": [
-      "clock",
-      "alarm",
-      "alarms",
-      "timer",
-      "stopwatch",
-      "world clock",
-      "time"
-    ],
-    "keywords": [
-      "clock",
-      "alarm",
-      "set alarm",
-      "wake me up",
-      "timer",
-      "countdown",
-      "stopwatch",
-      "world clock",
-      "check time",
-      "time zones"
-    ],
-    "purpose": "Best suited to managing alarms, timers, stopwatch sessions and time across locations."
-  },
-  {
-    "id": "real-life-simulator",
-    "name": "Real Life Simulator",
-    "url": "https://supermanmubashir-png.github.io/RLS/",
-    "icon": "🎮",
-    "description": "A browser-based life simulation game in the MirStudio Games collection.",
-    "category": "games",
-    "categories": [
-      "games"
-    ],
-    "tags": [
-      "game",
-      "games",
-      "life simulation",
-      "simulator",
-      "simulation",
-      "virtual life"
-    ],
-    "keywords": [
-      "real life simulator",
-      "rls",
-      "life simulator",
-      "life simulation game",
-      "simulation game",
-      "simulator game",
-      "virtual life"
-    ],
-    "purpose": "Best suited to exploring a life-simulation game in the browser."
-  },
-  {
-    "id": "troll-devil",
-    "name": "Troll Devil",
-    "url": "https://supermanmubashir-png.github.io/TrollDevil/",
-    "icon": "👾",
-    "description": "A troll-style browser game with playful surprises and challenging gameplay.",
-    "category": "games",
-    "categories": [
-      "games"
-    ],
-    "tags": [
-      "game",
-      "games",
-      "troll game",
-      "challenge",
-      "platform game",
-      "surprise game"
-    ],
-    "keywords": [
-      "troll devil",
-      "trolldevil",
-      "troll game",
-      "troll platformer",
-      "tricky game",
-      "annoying game",
-      "challenging game",
-      "platform game"
-    ],
-    "purpose": "Best suited to playing a troll-style game built around unexpected challenges."
-  },
-  {
-    "id": "calculator",
-    "name": "Calculator",
-    "url": "https://supermanmubashir-png.github.io/Calculator/",
-    "icon": "🧮",
-    "description": "A dedicated browser calculator in the MirStudio Utilities collection.",
-    "category": "utility",
-    "categories": [
-      "utility"
-    ],
-    "tags": [
-      "calculator",
-      "calculations",
-      "math",
-      "mathematics",
-      "numbers",
-      "utility"
-    ],
-    "keywords": [
-      "calculator",
-      "calculate",
-      "calculation",
-      "math calculator",
-      "mathematics",
-      "solve calculations",
-      "arithmetic",
-      "numbers"
-    ],
-    "purpose": "Best suited to carrying out calculations in a dedicated calculator app."
-  }
-,{
-  "id": "minecraft-website",
-  "name": "Minecraft Website",
-  "url": "https://supermanmubashir-png.github.io/minecraft-website/",
-  "icon": "⛏️",
-  "description": "A dedicated Minecraft-themed website experience in the MirStudio ecosystem.",
-  "category": "games",
-  "categories": [
-    "games"
-  ],
-  "tags": [
-    "minecraft",
-    "minecraft website",
-    "game website",
-    "minecraft information",
-    "gaming"
-  ],
-  "keywords": [
-    "minecraft website",
-    "minecraft",
-    "minecraft site",
-    "minecraft information",
-    "minecraft gaming"
-  ],
-  "purpose": "Best suited to exploring the Minecraft website experience."
-},
-{
-  "id": "67",
-  "name": "67",
-  "url": "https://supermanmubashir-png.github.io/67/",
-  "repo": "https://github.com/supermanmubashir-png/67",
-  "icon": "🔢",
-  "description": "67 — Shayaan's favourite number. A playful number-themed reveal experience.",
-  "category": "games",
-  "categories": [
-    "games"
-  ],
-  "tags": [
-    "67",
-    "sixty seven",
-    "Shayaan",
-    "Shayaan's favourite number",
-    "favourite number",
-    "number reveal",
-    "countdown",
-    "number website"
-  ],
-  "keywords": [
-    "67",
-    "sixty seven",
-    "sixty-seven",
-    "shayaan",
-    "shayaan67",
-    "shayaan's favourite number",
-    "shayaan favourite number",
-    "favourite number",
-    "favorite number",
-    "number reveal",
-    "67 reveal",
-    "67 website"
-  ],
-  "purpose": "Best suited to enjoying the 67 reveal experience — Shayaan's favourite number."
-}
-,
-  {
-    "id": "dochub",
-    "name": "DocHub",
-    "url": "https://supermanmubashir-png.github.io/DocHub/",
-    "repo": "https://github.com/supermanmubashir-png/DocHub",
-    "icon": "📚",
-    "description": "An offline-first document workspace for organising files, editing supported Office documents and optionally protecting selected files in an encrypted Vault.",
-    "category": "productivity",
-    "categories": ["productivity"],
-    "tags": ["document hub", "document manager", "file library", "Word documents", "spreadsheets", "presentations", "PDF reader", "encrypted vault", "secure document storage", "offline documents"],
-    "keywords": ["dochub", "doc hub", "documents", "document manager", "manage documents", "organise documents", "organize documents", "document library", "file library", "Word", "DOC", "DOCX", "Excel", "XLSX", "PowerPoint", "PPTX", "PDF", "edit documents", "document editor", "secure vault", "encrypted vault", "protect files", "private documents"],
-    "purpose": "Best suited to organising documents, working with supported Office and text files, and optionally protecting selected files in an encrypted Vault."
-  },
-  {
-    "id": "numberlab",
-    "name": "NumberLab",
-    "url": "https://supermanmubashir-png.github.io/NumberLab",
-    "repo": "https://github.com/supermanmubashir-png/NumberLab",
-    "icon": "🔢",
-    "description": "A scientific calculator and 40+ number tools for calculations, number properties, conversions and exploration.",
-    "category": "utility",
-    "categories": ["utility"],
-    "tags": ["NumberLab", "number toolkit", "scientific calculator", "number tools", "prime numbers", "factorisation", "number conversion", "random number generator", "mathematics", "calculation"],
-    "keywords": ["numberlab", "number lab", "number tools", "number toolkit", "scientific calculator", "calculator", "math", "mathematics", "trigonometry", "logarithms", "factorial", "prime number", "prime numbers", "composite numbers", "factors", "prime factorization", "prime factorisation", "GCD", "LCM", "Fibonacci", "binary", "octal", "decimal", "hexadecimal", "roman numerals", "number to words", "random number generator", "even odd", "multiplication table", "percentage", "statistics"],
-    "purpose": "Best suited to scientific calculations and exploring number properties, conversions and other everyday maths tools."
-  }
-,
-  {
-    "id": "stomach-fight",
-    "name": "Stomach Fight",
-    "url": "https://supermanmubashir-png.github.io/StomachFight/",
-    "repo": "https://github.com/supermanmubashir-png/StomachFight",
-    "icon": "🥊",
-    "description": "A story-driven browser fighting game with a 200-level progression, major boss events and unlockable rewards.",
-    "category": "games",
-    "categories": ["games"],
-    "tags": ["fighting game", "200 levels", "boss battles", "costume collection", "combo system", "crowd reactions", "destructible environments", "finisher animations", "boss gallery", "story cutscenes", "keyboard controls", "saved progress"],
-    "keywords": ["stomach fight", "stomachfight", "fighting game", "browser fighting game", "bilal", "200 levels", "boss battles", "costumes", "combos"],
-    "purpose": "Best suited to playing a story-driven fighting game with level progression, boss challenges and unlockable costumes."
-  }
-];
+      {
+        "id": "miros",
+        "name": "MirOS",
+        "url": "https://supermanmubashir-png.github.io/MirOS/",
+        "icon": "🖥️",
+        "description": "An immersive desktop web operating-system interface with window management, themes and modular app shortcuts.",
+        "category": "os",
+        "categories": [
+          "os"
+        ],
+        "tags": [
+          "desktop experience",
+          "desktop operating system",
+          "web os",
+          "browser desktop",
+          "window management",
+          "desktop interface"
+        ],
+        "keywords": [
+          "miros",
+          "web os",
+          "web operating system",
+          "desktop web os",
+          "browser operating system",
+          "desktop environment",
+          "virtual desktop",
+          "desktop interface"
+        ],
+        "purpose": "Best suited to an immersive desktop-style web operating-system experience."
+      },
+      {
+        "id": "syncbee",
+        "name": "SyncBee",
+        "url": "https://supermanmubashir-png.github.io/SyncBee",
+        "icon": "💬",
+        "description": "A chatting and file-sending application with UtiliX-powered message assistance and file sharing.",
+        "category": "social",
+        "categories": [
+          "social",
+          "ai"
+        ],
+        "tags": [
+          "chatting",
+          "messaging",
+          "send files",
+          "file sharing",
+          "peer messaging",
+          "real-time chat",
+          "share documents"
+        ],
+        "keywords": [
+          "syncbee",
+          "chat app",
+          "chatting",
+          "chat with friends",
+          "send files",
+          "send file",
+          "share files",
+          "file transfer",
+          "transfer files",
+          "messaging",
+          "message people",
+          "file sharing",
+          "real time chat",
+          "peer chat"
+        ],
+        "purpose": "Best suited to chatting with others and sending or sharing files."
+      },
+      {
+        "id": "utilix",
+        "name": "UtiliX",
+        "url": "https://supermanmubashir-png.github.io/UtiliX",
+        "icon": "⚡",
+        "description": "A general-purpose AI assistant for everyday questions, learning, writing, coding guidance and step-by-step problem solving.",
+        "category": "ai",
+        "categories": [
+          "ai"
+        ],
+        "tags": [
+          "AI assistant",
+          "everyday questions",
+          "study help",
+          "writing assistance",
+          "coding guidance",
+          "explanations",
+          "problem solving",
+          "daily tasks"
+        ],
+        "keywords": [
+          "utilix",
+          "general ai",
+          "everyday ai",
+          "assistant",
+          "ask questions",
+          "daily tasks",
+          "general questions",
+          "help me",
+          "problem solving",
+          "study assistant",
+          "ai chatbot",
+          "explain something",
+          "help with homework",
+          "learn a topic",
+          "write something",
+          "improve writing",
+          "coding help",
+          "debug code",
+          "brainstorm ideas",
+          "summarise",
+          "summarize",
+          "step by step help"
+        ],
+        "purpose": "Best suited to everyday AI help, study support, writing, explanations and practical problem solving."
+      },
+      {
+        "id": "ayah-ai",
+        "name": "AyahAI",
+        "url": "https://supermanmubashir-png.github.io/AyahAI/",
+        "icon": "🤖",
+        "description": "A conversational AI experience focused on Islamic topics, Quran and Hadith exploration, and broader knowledge.",
+        "category": "ai",
+        "categories": [
+          "ai",
+          "quranic"
+        ],
+        "tags": [
+          "islamic topics",
+          "quran questions",
+          "islamic learning",
+          "religious knowledge",
+          "ayah explanation",
+          "hadith questions"
+        ],
+        "keywords": [
+          "ayahai",
+          "islamic",
+          "islam",
+          "quran question",
+          "quranic",
+          "explain ayah",
+          "tafsir",
+          "hadith question",
+          "islamic knowledge",
+          "religious",
+          "islamic scholarship",
+          "islamic ai"
+        ],
+        "purpose": "Best suited to exploring Islamic topics and asking Quran- or Hadith-related questions."
+      },
+      {
+        "id": "quran-reader-plus",
+        "name": "Quran Reader+",
+        "url": "https://supermanmubashir-png.github.io/Quraan-Pro",
+        "icon": "📖",
+        "description": "A digital Quran reading experience with audio, recitation and AyahAI contextual insights.",
+        "category": "quran-reader",
+        "categories": [
+          "quran-reader",
+          "quranic",
+          "ai"
+        ],
+        "tags": [
+          "quran reader",
+          "read quran",
+          "recitation",
+          "tilawat",
+          "quran audio",
+          "translation",
+          "mushaf"
+        ],
+        "keywords": [
+          "quran reader plus",
+          "quran reader+",
+          "quraan pro",
+          "quran pro",
+          "read quran",
+          "read the quran",
+          "reading quran",
+          "recite quran",
+          "quran recitation",
+          "quran translation",
+          "tilawat",
+          "listen quran",
+          "mushaf",
+          "quran audio"
+        ],
+        "purpose": "Best suited to reading the Quran and listening to recitation."
+      },
+      {
+        "id": "quran-hub",
+        "name": "Quran Hub",
+        "url": "https://supermanmubashir-png.github.io/QuraanHub",
+        "icon": "🕋",
+        "description": "A unified Quran reader hub bringing seven different Quran reader experiences into one app.",
+        "category": "quran-reader",
+        "categories": [
+          "quran-reader",
+          "quranic"
+        ],
+        "tags": [
+          "multiple quran readers",
+          "seven quran readers",
+          "quran reader collection",
+          "reader hub",
+          "compare quran readers"
+        ],
+        "keywords": [
+          "quran hub",
+          "quranhub",
+          "multiple quran readers",
+          "seven quran readers",
+          "7 quran readers",
+          "different quran readers",
+          "quran reader apps",
+          "switch quran readers",
+          "quran app collection"
+        ],
+        "purpose": "Best suited to exploring and switching between multiple Quran reader experiences."
+      },
+      {
+        "id": "noor-al-quran",
+        "name": "Noor Al Quran",
+        "url": "https://supermanmubashir-png.github.io/NoorAlQuraan/",
+        "icon": "🌙",
+        "description": "An advanced Quran reader featuring detailed typography, search and reciter features, with AyahAI integration.",
+        "category": "quran-reader",
+        "categories": [
+          "quran-reader",
+          "quranic",
+          "ai"
+        ],
+        "tags": [
+          "advanced quran reader",
+          "quran search",
+          "reciters",
+          "quran typography",
+          "ayahai integration"
+        ],
+        "keywords": [
+          "noor al quran",
+          "noor quran",
+          "advanced quran reader",
+          "deep quran search",
+          "search quran",
+          "quran reciter",
+          "quran reading tools",
+          "quran typography"
+        ],
+        "purpose": "Best suited to an advanced Quran reading experience with search and reciter features."
+      },
+      {
+        "id": "smart-notes",
+        "name": "Smart Notes",
+        "url": "https://supermanmubashir-png.github.io/SmartNotes",
+        "icon": "📝",
+        "description": "A quick, organised note-taking tool with UtiliX-powered summarisation and automatic categorisation.",
+        "category": "productivity",
+        "categories": [
+          "productivity",
+          "ai"
+        ],
+        "tags": [
+          "notes",
+          "note taking",
+          "writing",
+          "organise notes",
+          "personal notes",
+          "summarise notes",
+          "categorise notes"
+        ],
+        "keywords": [
+          "smart notes",
+          "write notes",
+          "take notes",
+          "organize notes",
+          "organise notes",
+          "notebook",
+          "jot down",
+          "save notes",
+          "text notes",
+          "summarize notes",
+          "summarise notes",
+          "organize my notes"
+        ],
+        "purpose": "Best suited to writing, organising and summarising notes."
+      },
+      {
+        "id": "windows-12",
+        "name": "Windows 12",
+        "url": "https://supermanmubashir-png.github.io/Windows12/",
+        "icon": "💻",
+        "description": "A futuristic desktop-style operating-system web interface with fluid layouts and settings.",
+        "category": "os",
+        "categories": [
+          "os"
+        ],
+        "tags": [
+          "desktop interface",
+          "desktop os",
+          "operating system",
+          "pc experience",
+          "windows style",
+          "web desktop"
+        ],
+        "keywords": [
+          "windows12",
+          "windows 12",
+          "desktop",
+          "operating system",
+          "os interface",
+          "pc desktop",
+          "computer desktop",
+          "desktop environment",
+          "windows-like desktop",
+          "windows interface"
+        ],
+        "purpose": "Best suited to exploring a futuristic Windows-style desktop web interface."
+      },
+      {
+        "id": "speedometer",
+        "name": "Speedometer",
+        "url": "https://supermanmubashir-png.github.io/Speedometer/",
+        "icon": "🏎️",
+        "description": "A real-time GPS speed and travel-metrics tracker for supported devices.",
+        "category": "speedometer",
+        "categories": [
+          "speedometer"
+        ],
+        "tags": [
+          "speed tracking",
+          "travel speed",
+          "speedometer",
+          "vehicle speed",
+          "gps speed"
+        ],
+        "keywords": [
+          "speedometer",
+          "speed",
+          "track speed",
+          "track my speed",
+          "speed while travelling",
+          "speed while traveling",
+          "vehicle speed",
+          "travel speed",
+          "how fast",
+          "speed tracking",
+          "gps speed"
+        ],
+        "purpose": "Best suited to straightforward real-time speed tracking while travelling."
+      },
+      {
+        "id": "speedometer-plus",
+        "name": "Speedometer+",
+        "url": "https://supermanmubashir-png.github.io/SpeedometerPlus/",
+        "icon": "🚀",
+        "description": "Advanced speed and travel telemetry with trip history, HUD modes and export capabilities.",
+        "category": "speedometer",
+        "categories": [
+          "speedometer"
+        ],
+        "tags": [
+          "advanced speed tracking",
+          "travel tracking",
+          "speedometer plus",
+          "trip history",
+          "telemetry",
+          "hud modes"
+        ],
+        "keywords": [
+          "speedometer plus",
+          "speedometer+",
+          "advanced speed",
+          "advanced tracking",
+          "trip tracking",
+          "travel tracking",
+          "more speed data",
+          "trip history",
+          "speed telemetry",
+          "hud speedometer",
+          "export speed data"
+        ],
+        "purpose": "Best suited when you want advanced speed telemetry, trip history and extra tracking tools."
+      },
+      {
+        "id": "filics",
+        "name": "Filics",
+        "url": "https://supermanmubashir-png.github.io/Filics/",
+        "repo": "https://github.com/supermanmubashir-png/Filics",
+        "icon": "📁",
+        "description": "A combined file explorer and gallery for browsing folders, organising files and viewing photos.",
+        "category": "productivity",
+        "categories": [
+          "productivity"
+        ],
+        "tags": [
+          "file manager",
+          "file explorer",
+          "gallery",
+          "photos",
+          "images",
+          "folders",
+          "albums",
+          "organise files",
+          "browse files"
+        ],
+        "keywords": [
+          "filics",
+          "file manager",
+          "file explorer",
+          "browse files",
+          "manage files",
+          "open folders",
+          "folder browser",
+          "photo gallery",
+          "view photos",
+          "view images",
+          "albums",
+          "organize files",
+          "organise files"
+        ],
+        "purpose": "Best suited to browsing files and folders while keeping photo viewing and gallery tools together."
+      },
+      {
+        "id": "camera",
+        "name": "Camera",
+        "url": "https://supermanmubashir-png.github.io/Camera/",
+        "repo": "https://github.com/supermanmubashir-png/Camera",
+        "icon": "📷",
+        "description": "A mobile-first camera experience with photography, video and creative capture modes.",
+        "category": "utility",
+        "categories": [
+          "utility"
+        ],
+        "tags": [
+          "camera",
+          "photography",
+          "photo capture",
+          "video recording",
+          "camera modes",
+          "mobile camera"
+        ],
+        "keywords": [
+          "camera",
+          "take a photo",
+          "take photos",
+          "photography",
+          "record video",
+          "video camera",
+          "capture image",
+          "camera app",
+          "portrait photo",
+          "night photography",
+          "panorama"
+        ],
+        "purpose": "Best suited to capturing photos and videos with a dedicated mobile camera interface."
+      },
+      {
+        "id": "compass",
+        "name": "Compass",
+        "url": "https://supermanmubashir-png.github.io/Compass/",
+        "repo": "https://github.com/supermanmubashir-png/Compass",
+        "icon": "🧭",
+        "description": "A compass utility with a dedicated Qibla direction experience.",
+        "category": "utility",
+        "categories": [
+          "utility"
+        ],
+        "tags": [
+          "compass",
+          "qibla",
+          "qibla direction",
+          "direction finder",
+          "navigation",
+          "heading"
+        ],
+        "keywords": [
+          "compass",
+          "find direction",
+          "direction finder",
+          "which direction",
+          "qibla",
+          "qibla direction",
+          "qibla finder",
+          "kaaba direction",
+          "heading",
+          "navigation direction"
+        ],
+        "purpose": "Best suited to checking direction and finding the Qibla direction."
+      },
+      {
+        "id": "flashlight",
+        "name": "Flashlight",
+        "url": "https://supermanmubashir-png.github.io/Flashlight/",
+        "repo": "https://github.com/supermanmubashir-png/Flashlight",
+        "icon": "🔦",
+        "description": "A versatile flashlight utility with torch and screen-light modes and customisation options.",
+        "category": "utility",
+        "categories": [
+          "utility"
+        ],
+        "tags": [
+          "flashlight",
+          "torch",
+          "screen light",
+          "SOS light",
+          "colour screen",
+          "light patterns"
+        ],
+        "keywords": [
+          "flashlight",
+          "torch",
+          "turn on light",
+          "phone torch",
+          "screen light",
+          "SOS light",
+          "light patterns",
+          "flash patterns",
+          "bright screen",
+          "flashlight timer"
+        ],
+        "purpose": "Best suited to using the phone's torch or screen as a customisable light."
+      },
+      {
+        "id": "clock",
+        "name": "Clock",
+        "url": "https://supermanmubashir-png.github.io/Clock/",
+        "repo": "https://github.com/supermanmubashir-png/Clock",
+        "icon": "🕒",
+        "description": "A clock utility bringing together alarms, timers, stopwatch and world-time tools.",
+        "category": "utility",
+        "categories": [
+          "utility"
+        ],
+        "tags": [
+          "clock",
+          "alarm",
+          "alarms",
+          "timer",
+          "stopwatch",
+          "world clock",
+          "time"
+        ],
+        "keywords": [
+          "clock",
+          "alarm",
+          "set alarm",
+          "wake me up",
+          "timer",
+          "countdown",
+          "stopwatch",
+          "world clock",
+          "check time",
+          "time zones"
+        ],
+        "purpose": "Best suited to managing alarms, timers, stopwatch sessions and time across locations."
+      },
+      {
+        "id": "real-life-simulator",
+        "name": "Real Life Simulator",
+        "url": "https://supermanmubashir-png.github.io/RLS/",
+        "icon": "🎮",
+        "description": "A browser-based life simulation game in the MirStudio Games collection.",
+        "category": "games",
+        "categories": [
+          "games"
+        ],
+        "tags": [
+          "game",
+          "games",
+          "life simulation",
+          "simulator",
+          "simulation",
+          "virtual life"
+        ],
+        "keywords": [
+          "real life simulator",
+          "rls",
+          "life simulator",
+          "life simulation game",
+          "simulation game",
+          "simulator game",
+          "virtual life"
+        ],
+        "purpose": "Best suited to exploring a life-simulation game in the browser."
+      },
+      {
+        "id": "troll-devil",
+        "name": "Troll Devil",
+        "url": "https://supermanmubashir-png.github.io/TrollDevil/",
+        "icon": "👾",
+        "description": "A troll-style browser game with playful surprises and challenging gameplay.",
+        "category": "games",
+        "categories": [
+          "games"
+        ],
+        "tags": [
+          "game",
+          "games",
+          "troll game",
+          "challenge",
+          "platform game",
+          "surprise game"
+        ],
+        "keywords": [
+          "troll devil",
+          "trolldevil",
+          "troll game",
+          "troll platformer",
+          "tricky game",
+          "annoying game",
+          "challenging game",
+          "platform game"
+        ],
+        "purpose": "Best suited to playing a troll-style game built around unexpected challenges."
+      },
+      {
+        "id": "calculator",
+        "name": "Calculator",
+        "url": "https://supermanmubashir-png.github.io/Calculator/",
+        "icon": "🧮",
+        "description": "A dedicated browser calculator in the MirStudio Utilities collection.",
+        "category": "utility",
+        "categories": [
+          "utility"
+        ],
+        "tags": [
+          "calculator",
+          "calculations",
+          "math",
+          "mathematics",
+          "numbers",
+          "utility"
+        ],
+        "keywords": [
+          "calculator",
+          "calculate",
+          "calculation",
+          "math calculator",
+          "mathematics",
+          "solve calculations",
+          "arithmetic",
+          "numbers"
+        ],
+        "purpose": "Best suited to carrying out calculations in a dedicated calculator app."
+      },
+      {
+        "id": "minecraft-website",
+        "name": "Minecraft Website",
+        "url": "https://supermanmubashir-png.github.io/minecraft-website/",
+        "icon": "⛏️",
+        "description": "A dedicated Minecraft-themed website experience in the MirStudio ecosystem.",
+        "category": "games",
+        "categories": [
+          "games"
+        ],
+        "tags": [
+          "minecraft",
+          "minecraft website",
+          "game website",
+          "minecraft information",
+          "gaming"
+        ],
+        "keywords": [
+          "minecraft website",
+          "minecraft",
+          "minecraft site",
+          "minecraft information",
+          "minecraft gaming"
+        ],
+        "purpose": "Best suited to exploring the Minecraft website experience."
+      },
+      {
+        "id": "67",
+        "name": "67",
+        "url": "https://supermanmubashir-png.github.io/67/",
+        "repo": "https://github.com/supermanmubashir-png/67",
+        "icon": "🔢",
+        "description": "67 — Shayaan's favourite number. A playful number-themed reveal experience.",
+        "category": "games",
+        "categories": [
+          "games"
+        ],
+        "tags": [
+          "67",
+          "sixty seven",
+          "Shayaan",
+          "Shayaan's favourite number",
+          "favourite number",
+          "number reveal",
+          "countdown",
+          "number website"
+        ],
+        "keywords": [
+          "67",
+          "sixty seven",
+          "sixty-seven",
+          "shayaan",
+          "shayaan67",
+          "shayaan's favourite number",
+          "shayaan favourite number",
+          "favourite number",
+          "favorite number",
+          "number reveal",
+          "67 reveal",
+          "67 website"
+        ],
+        "purpose": "Best suited to enjoying the 67 reveal experience — Shayaan's favourite number."
+      },
+      {
+        "id": "dochub",
+        "name": "DocHub",
+        "url": "https://supermanmubashir-png.github.io/DocHub/",
+        "repo": "https://github.com/supermanmubashir-png/DocHub",
+        "icon": "📚",
+        "description": "An offline-first document workspace for organising files, editing supported Office documents and optionally protecting selected files in an encrypted Vault.",
+        "category": "productivity",
+        "categories": [
+          "productivity"
+        ],
+        "tags": [
+          "document hub",
+          "document manager",
+          "file library",
+          "Word documents",
+          "spreadsheets",
+          "presentations",
+          "PDF reader",
+          "encrypted vault",
+          "secure document storage",
+          "offline documents"
+        ],
+        "keywords": [
+          "dochub",
+          "doc hub",
+          "documents",
+          "document manager",
+          "manage documents",
+          "organise documents",
+          "organize documents",
+          "document library",
+          "file library",
+          "Word",
+          "DOC",
+          "DOCX",
+          "Excel",
+          "XLSX",
+          "PowerPoint",
+          "PPTX",
+          "PDF",
+          "edit documents",
+          "document editor",
+          "secure vault",
+          "encrypted vault",
+          "protect files",
+          "private documents"
+        ],
+        "purpose": "Best suited to organising documents, working with supported Office and text files, and optionally protecting selected files in an encrypted Vault."
+      },
+      {
+        "id": "numberlab",
+        "name": "NumberLab",
+        "url": "https://supermanmubashir-png.github.io/NumberLab",
+        "repo": "https://github.com/supermanmubashir-png/NumberLab",
+        "icon": "🔢",
+        "description": "A scientific calculator and 40+ number tools for calculations, number properties, conversions and exploration.",
+        "category": "utility",
+        "categories": [
+          "utility"
+        ],
+        "tags": [
+          "NumberLab",
+          "number toolkit",
+          "scientific calculator",
+          "number tools",
+          "prime numbers",
+          "factorisation",
+          "number conversion",
+          "random number generator",
+          "mathematics",
+          "calculation"
+        ],
+        "keywords": [
+          "numberlab",
+          "number lab",
+          "number tools",
+          "number toolkit",
+          "scientific calculator",
+          "calculator",
+          "math",
+          "mathematics",
+          "trigonometry",
+          "logarithms",
+          "factorial",
+          "prime number",
+          "prime numbers",
+          "composite numbers",
+          "factors",
+          "prime factorization",
+          "prime factorisation",
+          "GCD",
+          "LCM",
+          "Fibonacci",
+          "binary",
+          "octal",
+          "decimal",
+          "hexadecimal",
+          "roman numerals",
+          "number to words",
+          "random number generator",
+          "even odd",
+          "multiplication table",
+          "percentage",
+          "statistics"
+        ],
+        "purpose": "Best suited to scientific calculations and exploring number properties, conversions and other everyday maths tools."
+      },
+      {
+        "id": "stomach-fight",
+        "name": "Stomach Fight",
+        "url": "https://supermanmubashir-png.github.io/StomachFight/",
+        "repo": "https://github.com/supermanmubashir-png/StomachFight",
+        "icon": "🥊",
+        "description": "A story-driven browser fighting game with a 200-level progression, major boss events and unlockable rewards.",
+        "category": "games",
+        "categories": [
+          "games"
+        ],
+        "tags": [
+          "fighting game",
+          "200 levels",
+          "boss battles",
+          "costume collection",
+          "combo system",
+          "crowd reactions",
+          "destructible environments",
+          "finisher animations",
+          "boss gallery",
+          "story cutscenes",
+          "keyboard controls",
+          "saved progress"
+        ],
+        "keywords": [
+          "stomach fight",
+          "stomachfight",
+          "fighting game",
+          "browser fighting game",
+          "bilal",
+          "200 levels",
+          "boss battles",
+          "costumes",
+          "combos"
+        ],
+        "purpose": "Best suited to playing a story-driven fighting game with level progression, boss challenges and unlockable costumes."
+      },
+      {
+        "id": "miros-mobile",
+        "name": "MirOS -Mobile",
+        "url": "",
+        "icon": "📱",
+        "description": "The mobile edition of MirOS is in development and will launch soon.",
+        "category": "os",
+        "categories": [
+          "os"
+        ],
+        "tags": [
+          "coming soon",
+          "mobile operating system",
+          "mobile interface",
+          "MirOS mobile"
+        ],
+        "keywords": [
+          "miros mobile",
+          "miros-mobile",
+          "miros -mobile",
+          "mobile os",
+          "mobile operating system",
+          "coming soon"
+        ],
+        "purpose": "A mobile-focused MirOS experience. Launching soon.",
+        "comingSoon": true
+      }
+    ];
     const APP_ASSETS = {
       'minecraft-website': {icon:'assets/minecraftwebsiteicon.png', shots:['assets/minecraftwebsite1.png','assets/minecraftwebsite2.png']},
       'miros': {icon:'assets/mirosicon.png', shots:['assets/miros1.png','assets/miros2.png']},
