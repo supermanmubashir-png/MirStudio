@@ -29,7 +29,7 @@ MirStudio brings your apps, useful tools, favourites, activity and updates toget
 
 ## Explore the ecosystem
 
-MirStudio brings together 24 apps across productivity, learning, utilities, creativity and entertainment. Open Explore to browse the catalogue, search for an app, view its details and visit its official destination.
+MirStudio brings together 25 apps across productivity, learning, utilities, creativity and entertainment. Open Explore to browse the catalogue, search for an app, view its details and visit its official destination.
 
 ## Your Home dashboard
 
@@ -53,6 +53,10 @@ Each app has its own shareable MirStudio detail address. Open a profile from Exp
 - [Release history](https://github.com/supermanmubashir-png/MirStudio/commits/main)
 
 
-## App installation
+## Installation
 
-Use **Install** to open an app's own website. If that website supports installation, use the browser's **Install app** or **Add to Home screen** option there. A hub cannot directly trigger an install prompt for a different website's origin.
+Install MirStudio itself from **Settings → App Preferences → Install MirStudio** when your browser offers the installation prompt. Individual catalogue entries use **Open app**; apps that have not launched yet are marked **Coming soon**.
+
+## MirOS updates
+
+MirOS has a new update available. **MirOS -Mobile** is listed as coming soon and cannot be opened until its launch.
