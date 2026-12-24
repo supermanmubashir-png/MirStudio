@@ -1,0 +1,20 @@
+{
+  "id": "./",
+  "name": "Video — MirStudio",
+  "short_name": "Video",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#fffaf0",
+  "theme_color": "#b88727",
+  "description": "Play video files selected from your device.",
+  "icons": [
+    {
+      "src": "../../icon.png",
+      "sizes": "192x192 512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

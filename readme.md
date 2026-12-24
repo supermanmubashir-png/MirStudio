@@ -1,8 +1,8 @@
-# MirStudio 4.4.2 — Golden Jubilee Edition
+# MirStudio 4.4.3 — Golden Jubilee Edition
 
 **50 apps · 25 new independent PWAs**
 
-Golden Jubilee is the default theme in this release. Silver Jubilee remains available as an alternative selectable theme. Silver Jubilee is also available in Settings → Appearance & Themes. Existing themes remain available.
+Golden Jubilee is the default theme. Silver Jubilee is also available in Settings → Appearance & Themes. Existing themes remain available.
 
 ## Existing catalogue (25)
 1. MirOS
@@ -65,3 +65,7 @@ Milestones include the existing app history, Silver Jubilee at 25 apps, each of 
 
 Website: https://supermanmubashir-png.github.io/MirStudio/  
 Repository: https://github.com/supermanmubashir-png/MirStudio
+
+
+## App icons
+The original PNG files in `assets/` are preserved and used for the nine catalogue apps that have matching source images. The remaining catalogue entries use embedded, app-specific SVG marks rather than emoji or remote icon substitutions.
