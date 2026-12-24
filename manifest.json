@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "MirStudio 4.4.3 — Golden Jubilee Edition",
+  "name": "MirStudio 4.4.4 — Golden Jubilee Edition",
   "short_name": "MirStudio",
-  "description": "Discover and launch 50 apps in the MirStudio Golden Jubilee ecosystem.",
+  "description": "Discover and launch 50 apps in the MirStudio 4.4.4 Golden Jubilee ecosystem.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
