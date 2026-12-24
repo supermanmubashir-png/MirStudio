@@ -1,4 +1,4 @@
-const CACHE_NAME = 'mirstudio-shell-v4.3.2-silver-jubilee';
+const CACHE_NAME = 'mirstudio-shell-v4.4.0-golden-jubilee';
 const CORE_FILES = ['./', './index.html', './manifest.json'];
 self.addEventListener('install', event => {
   event.waitUntil((async () => {

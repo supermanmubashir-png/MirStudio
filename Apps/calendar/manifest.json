@@ -1,0 +1,20 @@
+{
+  "id": "./",
+  "name": "Calendar — MirStudio",
+  "short_name": "Calendar",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#fffaf0",
+  "theme_color": "#b88727",
+  "description": "Save events with dates and times.",
+  "icons": [
+    {
+      "src": "../../icon.png",
+      "sizes": "192x192 512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

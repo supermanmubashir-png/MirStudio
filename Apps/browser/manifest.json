@@ -1,0 +1,20 @@
+{
+  "id": "./",
+  "name": "Browser — MirStudio",
+  "short_name": "Browser",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#fffaf0",
+  "theme_color": "#b88727",
+  "description": "Browse web pages and save bookmarks.",
+  "icons": [
+    {
+      "src": "../../icon.png",
+      "sizes": "192x192 512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

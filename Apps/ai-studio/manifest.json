@@ -1,0 +1,20 @@
+{
+  "id": "./",
+  "name": "AI Studio — MirStudio",
+  "short_name": "AI Studio",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#fffaf0",
+  "theme_color": "#b88727",
+  "description": "Create and save reusable prompt drafts.",
+  "icons": [
+    {
+      "src": "../../icon.png",
+      "sizes": "192x192 512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

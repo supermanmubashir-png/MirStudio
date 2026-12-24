@@ -1,0 +1,20 @@
+{
+  "id": "./",
+  "name": "Weather — MirStudio",
+  "short_name": "Weather",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#fffaf0",
+  "theme_color": "#b88727",
+  "description": "Check current weather using Open-Meteo when online.",
+  "icons": [
+    {
+      "src": "../../icon.png",
+      "sizes": "192x192 512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

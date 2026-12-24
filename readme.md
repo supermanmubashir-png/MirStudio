@@ -1,62 +1,67 @@
-# MirStudio
+# MirStudio 4.4.0 — Golden Jubilee Edition
 
-**One Connected Ecosystem. Discover, organise and enjoy your apps.**
+**50 apps · 25 new independent PWAs**
 
-MirStudio brings your apps, useful tools, favourites, activity and updates together in one clean dashboard.
+Golden Jubilee is the default theme. Silver Jubilee is also available in Settings → Appearance & Themes. Existing themes remain available.
 
-## What's new in 4.3.0
+## Existing catalogue (25)
+1. MirOS
+2. SyncBee
+3. UtiliX
+4. AyahAI
+5. Quran Reader+
+6. Quran Hub
+7. Noor Al Quran
+8. Smart Notes
+9. Windows 12
+10. Speedometer
+11. Speedometer+
+12. Filics
+13. Camera
+14. Compass
+15. Flashlight
+16. Clock
+17. Real Life Simulator
+18. Troll Devil
+19. Calculator
+20. Minecraft Website
+21. 67
+22. DocHub
+23. NumberLab
+24. Stomach Fight
+25. MirOS -Mobile (coming soon)
 
-- Added an **Add Widgets** picker containing MirStudio-built widgets only, including a daily planner, quick calculator, battery status, app categories, App of the Day, date card, quick launch and daily inspiration. Add previously removed widgets without resizing or rearranging the Home layout.
-- Expanded Settings into Personalisation, Apps & Experience, Account & Privacy, and Help & Information categories.
-- Added at least five functional controls or actions to every settings category while preserving existing settings and profile preferences.
-- Enhanced button styling with consistent rounded shapes, hover, pressed, focus and disabled states, plus mobile-friendly sizing.
+## New independent PWAs (25)
+26. [Browser](https://supermanmubashir-png.github.io/MirStudio/Apps/browser/)
+27. [Files](https://supermanmubashir-png.github.io/MirStudio/Apps/files/)
+28. [PDF](https://supermanmubashir-png.github.io/MirStudio/Apps/pdf/)
+29. [Translate](https://supermanmubashir-png.github.io/MirStudio/Apps/translate/)
+30. [Math](https://supermanmubashir-png.github.io/MirStudio/Apps/math/)
+31. [Dictionary](https://supermanmubashir-png.github.io/MirStudio/Apps/dictionary/)
+32. [Learn](https://supermanmubashir-png.github.io/MirStudio/Apps/learn/)
+33. [AI Studio](https://supermanmubashir-png.github.io/MirStudio/Apps/ai-studio/)
+34. [Weather](https://supermanmubashir-png.github.io/MirStudio/Apps/weather/)
+35. [Gallery](https://supermanmubashir-png.github.io/MirStudio/Apps/gallery/)
+36. [Music](https://supermanmubashir-png.github.io/MirStudio/Apps/music/)
+37. [Video](https://supermanmubashir-png.github.io/MirStudio/Apps/video/)
+38. [Recorder](https://supermanmubashir-png.github.io/MirStudio/Apps/recorder/)
+39. [Transfer](https://supermanmubashir-png.github.io/MirStudio/Apps/transfer/)
+40. [Backup](https://supermanmubashir-png.github.io/MirStudio/Apps/backup/)
+41. [Monitor](https://supermanmubashir-png.github.io/MirStudio/Apps/monitor/)
+42. [Paint](https://supermanmubashir-png.github.io/MirStudio/Apps/paint/)
+43. [Editor](https://supermanmubashir-png.github.io/MirStudio/Apps/editor/)
+44. [Animator](https://supermanmubashir-png.github.io/MirStudio/Apps/animator/)
+45. [Games](https://supermanmubashir-png.github.io/MirStudio/Apps/games/)
+46. [Studio News](https://supermanmubashir-png.github.io/MirStudio/Apps/studio-news/)
+47. [Calendar](https://supermanmubashir-png.github.io/MirStudio/Apps/calendar/)
+48. [Tasks](https://supermanmubashir-png.github.io/MirStudio/Apps/tasks/)
+49. [Chat](https://supermanmubashir-png.github.io/MirStudio/Apps/chat/)
+50. [Health](https://supermanmubashir-png.github.io/MirStudio/Apps/health/)
 
-- A large, redesigned Home hero panel with the MirStudio app icon, live date and time, and quick app search.
-- Every Home widget is included by default.
-- Remove individual widgets from Home with the compact × control on each widget.
-- Restore all removed widgets at any time from Settings → Home Dashboard or the empty Home state.
-- Widgets stay in a fixed dashboard layout: they cannot be resized or rearranged.
-- A fixed, responsive widget layout with no resizing or rearranging.
-- Home settings for the welcome message and personal note.
-- App Launcher, recently opened apps, favourites and app activity.
-- Discovery highlights, featured apps and news ticker.
-- Random App, Random Game and Surprise Me.
-- App statistics, collections and milestone progress.
-- Quick Search, calendar, digital clock and custom notes.
-- Refreshed navigation and direct links to app profiles.
-- Local profiles with separate preferences, favourites and activity.
-- Backup export and restore for saved MirStudio information.
+Each new app is inside `Apps/` and has its own `index.html`, `manifest.json`, `sw.js` and `readme.md`. Apps can be installed independently and cache their app shell for offline opening. Data stays in each app's local browser storage.
 
-## Explore the ecosystem
+## Milestones
+Milestones include the existing app history, Silver Jubilee at 25 apps, each of the 25 new app additions, and Golden Jubilee at 50 apps. Sort oldest-first or newest-first.
 
-MirStudio brings together 25 apps across productivity, learning, utilities, creativity and entertainment. Open Explore to browse the catalogue, search for an app, view its details and visit its official destination.
-
-## Your Home dashboard
-
-All available widgets appear on Home automatically the first time you use this version. Remove widgets you do not need with the × control on a widget. Removed widgets remain hidden for your local profile until you add them again using **Home → Add Widgets**, or restore all defaults from **Settings → Home Dashboard**. The layout is fixed; widgets cannot be resized or moved. The grid adapts automatically to the screen size.
-
-Use **Settings → Home Dashboard** to adjust the greeting, personal note and widget visibility. The **Add Widgets** picker contains MirStudio-built widgets only. Widget size and position remain fixed. Your preferences are saved with your local profile.
-
-## Profiles and privacy
-
-Profiles and preferences are stored locally in your browser on this device. They are not automatically synchronised between devices. Export a backup before clearing browser data or changing devices.
-
-MirStudio does not control the privacy practices or account systems of apps opened from its catalogue.
-
-## App details and links
-
-Each app has its own shareable MirStudio detail address. Open a profile from Explore and copy its direct link from the app details page.
-
-## Support and updates
-
-- [MirStudio project](https://github.com/supermanmubashir-png/MirStudio)
-- [Release history](https://github.com/supermanmubashir-png/MirStudio/commits/main)
-
-
-## Installation
-
-Install MirStudio itself from **Settings → App Preferences → Install MirStudio** when your browser offers the installation prompt. Individual catalogue entries use **Open app**; apps that have not launched yet are marked **Coming soon**.
-
-## MirOS updates
-
-MirOS has a new update available. **MirOS -Mobile** is listed as coming soon and cannot be opened until its launch.
+Website: https://supermanmubashir-png.github.io/MirStudio/  
+Repository: https://github.com/supermanmubashir-png/MirStudio
