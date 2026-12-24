@@ -2240,35 +2240,6 @@ body[data-theme="golden-jubilee"]{color-scheme:light;--bg:#f4e7c6;--bg2:#fffaf0;
       if (!src) return `<div class="${className} missing-icon" aria-hidden="true"><span class="icon-fallback">${fallback}</span></div>`;
       return `<div class="${className}" aria-hidden="true"><img src="${esc(src)}" alt="" loading="lazy" decoding="async" onerror="this.parentElement.classList.add('missing-icon');this.remove()"><span class="icon-fallback">${fallback}</span></div>`;
     }
-    const APP_ASSETS = {
-      'minecraft-website': {icon:'assets/minecraftwebsiteicon.png', shots:['assets/minecraftwebsite1.png','assets/minecraftwebsite2.png']},
-      'miros': {icon:'assets/mirosicon.png', shots:['assets/miros1.png','assets/miros2.png']},
-      'syncbee': {icon:'assets/syncbeeicon.png', shots:['assets/syncbee1.png','assets/syncbee2.png']},
-      'utilix': {icon:'assets/utilixicon.png', shots:['assets/utilix1.png','assets/utilix2.png']},
-      'ayah-ai': {icon:'assets/ayahaiicon.png', shots:['assets/ayahai1.png','assets/ayahai2.png']},
-      'quran-reader-plus': {icon:'assets/quranproicon.png', shots:['assets/quranpro1.png','assets/quranpro2.png']},
-      'quran-hub': {icon:'assets/quranhubicon.png', shots:['assets/quranhub1.png','assets/quranhub2.png']},
-      'noor-al-quran': {icon:'assets/nooralquranicon.png', shots:['assets/nooralquran1.png','assets/nooralquran2.png']},
-      'smart-notes': {icon:'assets/smartnotesicon.png', shots:['assets/smartnotes1.png','assets/smartnotes2.png']},
-      'windows-12': {icon:'assets/windows12icon.png', shots:['assets/windows121.png','assets/windows122.png']},
-      'speedometer': {icon:'assets/speedometericon.png', shots:['assets/speedometer1.png','assets/speedometer2.png']},
-      'speedometer-plus': {icon:'assets/speedometerplusicon.png', shots:['assets/speedometerplus1.png','assets/speedometerplus2.png']},
-      'filics': {icon:'assets/filicsicon.png', shots:['assets/filics1.png','assets/filics2.png']},
-      'camera': {icon:'assets/cameraicon.png', shots:['assets/camera1.png','assets/camera2.png']},
-      'compass': {icon:'assets/compassicon.png', shots:['assets/compass1.png','assets/compass2.png']},
-      'flashlight': {icon:'assets/flashlighticon.png', shots:['assets/flashlight1.png','assets/flashlight2.png']},
-      'clock': {icon:'assets/clockicon.png', shots:['assets/clock1.png','assets/clock2.png']},
-      'real-life-simulator': {icon:'assets/rlsicon.png', shots:['assets/rls1.png','assets/rls2.png']},
-      'troll-devil': {icon:'assets/trolldevilicon.png', shots:['assets/trolldevil1.png','assets/trolldevil2.png']},
-      'calculator': {icon:'assets/calculatoricon.png', shots:['assets/calculator1.png','assets/calculator2.png']}
-    };
-    function appIconMarkup(app, className='app-icon') {
-      const asset = APP_ASSETS[app.id];
-      const src = app.iconUrl || asset?.icon;
-      const fallback = esc(app.name.replace(/[^A-Za-z0-9]/g,'').slice(0,2).toUpperCase() || 'APP');
-      if (!src) return `<div class="${className} missing-icon" aria-hidden="true"><span class="icon-fallback">${fallback}</span></div>`;
-      return `<div class="${className}" aria-hidden="true"><img src="${esc(src)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.parentElement.classList.add('missing-icon');this.remove()"><span class="icon-fallback">${fallback}</span></div>`;
-    }
     const NEWS = [
   {
     "date": "22-12-2026 • MirOS update",
