@@ -416,6 +416,11 @@
     .milestone-apps{display:flex;gap:7px;flex-wrap:wrap;margin-top:13px}.milestone-app-pill{display:inline-flex;align-items:center;gap:6px;padding:6px 9px;border-radius:11px;background:var(--panel-strong);border:1px solid var(--line);font-size:10px;font-weight:750}.milestone-app-pill span{font-size:14px}
     .milestone-version{margin-top:11px;font-size:10px;color:var(--muted);font-weight:750}.milestone-empty{padding:20px;color:var(--muted);text-align:center}
     @media(max-width:600px){.milestones-launch{align-items:flex-start;flex-direction:column}.milestones-launch .primary-button{width:100%}.milestone-date{width:100%;margin-left:0}.milestone-summary-grid{gap:7px}.milestone-summary-grid>div{padding:10px}.milestone-summary-grid strong{font-size:18px}.milestone-item{padding-left:30px}.milestone-list:before{left:10px}.milestone-node{left:2px}}
+
+    /* MirStudio 4.4.0 polish: make the app-detail Open action easier to tap. */
+    .detail-action-group{flex:1 1 auto;min-width:0}
+    .detail-open-button{display:flex;align-items:center;justify-content:center;width:100%;min-width:0;min-height:58px;flex:1 1 auto;padding:0 24px;font-size:15px;border-radius:18px}
+    @media(max-width:650px){.detail-action-group{flex:1 1 auto}.detail-open-button{min-height:58px;font-size:15px}}
 </style>
 </head>
 <body data-theme="light" data-blur="balanced">
@@ -430,7 +435,7 @@
         <span><h1>MirStudio</h1><p>One connected ecosystem</p></span>
       </a>
       <div class="top-actions">
-        <div class="status-pill"><span class="status-dot"></span> 23-app milestone</div>
+        <div class="status-pill"><span class="status-dot"></span> 25-app milestone</div>
         <button class="icon-button" id="headerSearch" aria-label="Search apps" title="Search apps">⌕</button>
       </div>
     </header>
@@ -604,7 +609,7 @@
         <div class="about-grid" id="aboutContent">
           <section class="glass-card about-card"><h3>What is MirStudio?</h3><p>MirStudio is the central discovery and launch hub for the MirStudio ecosystem. It brings independent apps into one organised place so people can understand what each product does, compare options and open the experience that fits their task.</p></section>
           <section class="glass-card about-card"><h3>Why MirStudio exists</h3><p>The goal is to make a growing collection of useful apps feel connected without forcing them into one giant application. Each product keeps its own purpose and identity, while MirStudio provides a consistent place to find it.</p></section>
-          <section class="glass-card about-card"><h3>The ecosystem catalogue</h3><p>MirStudio currently lists 23 apps, including DocHub for document management, NumberLab for scientific calculations and number tools, browser games, Quran experiences, productivity apps and everyday utilities. The catalogue is grouped by purpose so related tools are easier to discover.</p></section>
+          <section class="glass-card about-card"><h3>The ecosystem catalogue</h3><p>MirStudio currently lists 25 apps, including DocHub for document management, NumberLab for scientific calculations and number tools, browser games, Quran experiences, productivity apps and everyday utilities. The catalogue is grouped by purpose so related tools are easier to discover.</p></section>
           <section class="glass-card about-card"><h3>How Explore works</h3><p>Search by app name, category, feature or the task you want to complete. Open an app's detail page to read its overview, see key features, read descriptions and features and find its official destination link.</p></section>
           <section class="glass-card about-card"><h3>Ask UtiliX · App Finder</h3><p>Ask UtiliX has one focused job: recommend the best fit from the MirStudio app catalogue based on what you want to do. It uses local keyword and intent matching, can suggest alternatives, and explains when the catalogue does not contain a suitable app. It is not a general-purpose chatbot and does not call an external AI service.</p></section>
           <section class="glass-card about-card"><h3>Personalisation</h3><p>Choose from 18 complete colour themes, switch between square and rectangle app layouts, adjust glass intensity and control background effects. Simple Mode reduces visual movement and decoration while keeping your selected theme and the main app features.</p></section>
@@ -620,10 +625,10 @@
           <div class="milestone-hero glass-card">
             <p class="eyebrow">OUR JOURNEY</p>
             <h2 id="milestonesTitle">From 3 apps to 23.</h2>
-            <p>MirCodeStudio's recorded journey ends at 11 apps. MirStudio carries the ecosystem forward, from its 11-app launch to today's 23-app catalogue.</p>
+            <p>MirCodeStudio's recorded journey ends at 11 apps. MirStudio carries the ecosystem forward, from its 11-app launch to today's 25-app catalogue.</p>
             <div class="milestone-summary-grid">
               <div><strong>11</strong><span>MirCodeStudio apps</span></div>
-              <div><strong>23</strong><span>MirStudio apps today</span></div>
+              <div><strong>25</strong><span>MirStudio apps today</span></div>
               <div><strong>4.1.4</strong><span>Current release</span></div>
             </div>
           </div>
