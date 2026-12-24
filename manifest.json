@@ -1,6 +1,6 @@
 {
   "id": "./",
-  "name": "MirStudio 4.3.0 — One Connected Ecosystem",
+  "name": "MirStudio 4.3.2 — Silver Jubilee Edition",
   "short_name": "MirStudio",
   "description": "Discover, organise and launch apps from one connected ecosystem.",
   "start_url": "./",
@@ -8,7 +8,7 @@
   "display": "standalone",
   "orientation": "any",
   "background_color": "#f8fafc",
-  "theme_color": "#edf3fb",
+  "theme_color": "#e9edf2",
   "icons": [
     {
       "src": "icon.png",
