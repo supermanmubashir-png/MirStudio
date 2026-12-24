@@ -3060,7 +3060,7 @@ body[data-theme="golden-jubilee"]{color-scheme:light;--bg:#f4e7c6;--bg2:#fffaf0;
     const FAV='mirone.favourites.v1';
     const RECENT='mirone.recent.v1';
     const safeParse=(key,fallback)=>{try{const value=JSON.parse(localStorage.getItem(key));return value??fallback}catch{return fallback}};
-    let prefs={...DEFAULTS,...safeParse(LEGACY_STORE,{}),...safeParse(STORE,{})};if(!['grid','list'].includes(prefs.appLayout))prefs.appLayout='list';if(!['sections','continuous','categories','playstore'].includes(prefs.exploreLayout))prefs.exploreLayout='sections';
+    let prefs={...DEFAULTS,...safeParse(LEGACY_STORE,{}),...safeParse(STORE,{})};if(prefs.theme==='light')prefs.theme='golden-jubilee';if(!['grid','list'].includes(prefs.appLayout))prefs.appLayout='list';if(!['sections','continuous','categories','playstore'].includes(prefs.exploreLayout))prefs.exploreLayout='sections';
     let favorites=safeParse(FAV,[]);if(!Array.isArray(favorites))favorites=[];
     let recent=safeParse(RECENT,[]);if(!Array.isArray(recent))recent=[];
     let activeFilter='all';let favOnly=false;let sortMode='created-newest';let toastTimer;
