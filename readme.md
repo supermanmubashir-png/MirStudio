@@ -1,4 +1,4 @@
-# MirStudio 4.4.3 — Golden Jubilee Edition
+# MirStudio 4.4.4 — Golden Jubilee Edition
 
 **50 apps · 25 new independent PWAs**
 
