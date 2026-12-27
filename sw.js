@@ -1,4 +1,4 @@
-const CACHE_NAME = 'mirstudio-shell-v4.4.4-golden-jubilee';
+const CACHE_NAME = 'mirstudio-shell-v4.5.0-golden-jubilee';
 const CORE_FILES = ['./', './index.html', './manifest.json'];
 self.addEventListener('install', event => {
   event.waitUntil((async () => {
@@ -11,7 +11,7 @@ self.addEventListener('install', event => {
 self.addEventListener('activate', event => {
   event.waitUntil((async () => {
     const keys = await caches.keys();
-    await Promise.all(keys.filter(key => key.startsWith('mirone-shell-') && key !== CACHE_NAME).map(key => caches.delete(key)));
+    await Promise.all(keys.filter(key => (key.startsWith('mirone-shell-') || key.startsWith('mirstudio-shell-')) && key !== CACHE_NAME).map(key => caches.delete(key)));
     await self.clients.claim();
   })());
 });
