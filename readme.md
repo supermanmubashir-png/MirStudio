@@ -1,4 +1,4 @@
-# MirStudio 4.5.1 — Golden Jubilee Edition
+# MirStudio 4.5.2 — Golden Jubilee Edition
 
 **51 catalogue apps · 25 independent PWAs · MTS available now**
 
@@ -61,7 +61,10 @@ Golden Jubilee is the default theme. Silver Jubilee is also available in Setting
 Each new app is inside `Apps/` and has its own `index.html`, `manifest.json`, `sw.js` and `readme.md`. Apps can be installed independently and cache their app shell for offline opening. Data stays in each app's local browser storage.
 
 ## Native game (51)
-51. **Master Theft Simulator (MTS) 1.5.0** — Available for Windows and Android. Choose Install and select a platform to download the corresponding official release asset.
+51. **Master Theft Simulator (MTS)** — Available for Windows and Android. Choose Install and select a platform to download the corresponding official release asset.
+
+### Automatic MTS release updates
+MirStudio checks GitHub's latest published stable MTS release on load. Keep both release attachments named `MTS.apk` and `MTS.exe`. The version (from the release title or tag), sizes, official download links and plain-text release notes are refreshed together. If the check fails or the latest release is incomplete, MirStudio retains the last verified complete release, or the bundled fallback. Installed copies are not updated automatically.
 
 ## Milestones
 Milestones include the existing app history, Silver Jubilee at 25 apps, each of the 25 new app additions, and Golden Jubilee at 50 apps. Sort oldest-first or newest-first.
